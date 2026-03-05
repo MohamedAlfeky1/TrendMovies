@@ -1,0 +1,76 @@
+{
+  "common": {
+    "appName": "تطبيق الأفلام",
+    "language": "اللغة",
+    "english": "الإنجليزية",
+    "arabic": "العربية",
+    "search": "بحث",
+    "searchPlaceholder": "ابحث عن أفلام أو ممثلين...",
+    "loading": "جاري التحميل...",
+    "min": "دقيقة"
+  },
+  "navbar": {
+    "login": "تسجيل الدخول",
+    "signup": "إنشاء حساب"
+  },
+  "auth": {
+    "welcome": "مرحباً، {{name}}!",
+    "login": "تسجيل الدخول",
+    "signup": "إنشاء حساب",
+    "signIn": "تسجيل الدخول",
+    "signingIn": "جاري تسجيل الدخول...",
+    "createAccount": "أنشئ حساباً جديداً للبدء",
+    "signInToAccount": "سجل الدخول إلى حسابك للمتابعة",
+    "email": "البريد الإلكتروني",
+    "password": "كلمة المرور",
+    "fullName": "الاسم الكامل",
+    "username": "اسم المستخدم",
+    "emailAddress": "عنوان البريد الإلكتروني",
+    "confirmPassword": "تأكيد كلمة المرور",
+    "enterEmail": "أدخل بريدك الإلكتروني",
+    "enterPassword": "أدخل كلمة المرور",
+    "enterFullName": "أدخل اسمك الكامل",
+    "chooseUsername": "اختر اسم مستخدم",
+    "emailPlaceholder": "البريد@example.com",
+    "rememberMe": "تذكرني",
+    "forgotPassword": "نسيت كلمة المرور؟",
+    "alreadyHaveAccount": "لديك حساب بالفعل؟",
+    "signInLink": "سجل الدخول",
+    "creatingAccount": "جاري إنشاء الحساب...",
+    "emailRequired": "البريد الإلكتروني مطلوب",
+    "invalidEmailFormat": "تنسيق بريد إلكتروني غير صحيح (xxx@xxxx.com)",
+    "invalidEmailFormatSimple": "تنسيق بريد إلكتروني غير صحيح",
+    "passwordRequired": "كلمة المرور مطلوبة",
+    "passwordMinLength": "يجب أن تكون كلمة المرور 8 أحرف على الأقل",
+    "passwordAtLeast": "8 أحرف على الأقل",
+    "passwordComplexity": "يجب أن تتضمن حرف كبير وصغير ورقم ورمز خاص",
+    "nameRequired": "الاسم مطلوب",
+    "usernameRequired": "اسم المستخدم مطلوب",
+    "usernameNoSpaces": "لا يمكن أن يحتوي اسم المستخدم على مسافات",
+    "confirmPasswordRequired": "يرجى تأكيد كلمة المرور",
+    "passwordsNotMatch": "كلمات المرور غير متطابقة"
+  },
+  "home": {
+    "popular": "الأكثر شعبية",
+    "movies": "الأفلام",
+    "tvSeries": "المسلسلات التلفزيونية"
+  },
+  "filmDetails": {
+    "loadingMovieDetails": "جاري تحميل تفاصيل الفيلم...",
+    "couldNotLoad": "تعذر تحميل تفاصيل الفيلم.",
+    "overview": "نظرة عامة",
+    "releaseDate": "تاريخ الإصدار",
+    "runtime": "المدة",
+    "popularity": "الشعبية"
+  },
+  "search": {
+    "resultsFor": "نتائج البحث عن:",
+    "noMoviesFound": "لم يتم العثور على أفلام تطابق بحثك."
+  },
+  "favourite": {
+    "myFavorites": "مفضلاتي",
+    "emptyList": "قائمة المفضلة فارغة حالياً",
+    "emptyListDescription": "ابحث عن أفلامك المفضلة وأضفها هنا لمشاهدتها لاحقاً.",
+    "browseMovies": "تصفح الأفلام"
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "common": {
+    "appName": "Movies App",
+    "language": "Language",
+    "english": "English",
+    "arabic": "Arabic",
+    "search": "Search",
+    "searchPlaceholder": "Search for movies or actors...",
+    "loading": "Loading...",
+    "min": "min"
+  },
+  "navbar": {
+    "login": "Login",
+    "signup": "Signup"
+  },
+  "auth": {
+    "welcome": "Welcome, {{name}}!",
+    "login": "Login",
+    "signup": "Sign up",
+    "signIn": "Sign In",
+    "signingIn": "Signing in...",
+    "createAccount": "Create a new account to get started",
+    "signInToAccount": "Sign in to your account to continue",
+    "email": "Email",
+    "password": "Password",
+    "fullName": "Full Name",
+    "username": "Username",
+    "emailAddress": "Email Address",
+    "confirmPassword": "Confirm Password",
+    "enterEmail": "Enter your email",
+    "enterPassword": "Enter your password",
+    "enterFullName": "Enter your full name",
+    "chooseUsername": "Choose a username",
+    "emailPlaceholder": "Email@example.com",
+    "rememberMe": "Remember me",
+    "forgotPassword": "Forgot password?",
+    "alreadyHaveAccount": "Already have an account?",
+    "signInLink": "Sign in",
+    "creatingAccount": "Creating account...",
+    "emailRequired": "Email is required",
+    "invalidEmailFormat": "Invalid email format (xxx@xxxx.com)",
+    "invalidEmailFormatSimple": "Invalid email format",
+    "passwordRequired": "Password is required",
+    "passwordMinLength": "Password must be at least 8 characters",
+    "passwordAtLeast": "At least 8 characters",
+    "passwordComplexity": "Must include Uppercase, Lowercase, Number and Special char",
+    "nameRequired": "Name is required",
+    "usernameRequired": "Username is required",
+    "usernameNoSpaces": "Username cannot contain spaces",
+    "confirmPasswordRequired": "Please confirm your password",
+    "passwordsNotMatch": "Passwords do not match"
+  },
+  "home": {
+    "popular": "Popular",
+    "movies": "Movies",
+    "tvSeries": "TV Series"
+  },
+  "filmDetails": {
+    "loadingMovieDetails": "Loading Movie Details...",
+    "couldNotLoad": "Movie details could not be loaded.",
+    "overview": "Overview",
+    "releaseDate": "Release Date",
+    "runtime": "Runtime",
+    "popularity": "Popularity"
+  },
+  "search": {
+    "resultsFor": "Results for:",
+    "noMoviesFound": "No movies found matching your search."
+  },
+  "favourite": {
+    "myFavorites": "My Favorites",
+    "emptyList": "Your favorites list is currently empty",
+    "emptyListDescription": "Find your favorite movies and add them here to watch them later.",
+    "browseMovies": "Browse Movies"
+  }
+}
